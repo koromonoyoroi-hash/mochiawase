@@ -384,16 +384,16 @@ a { color: #895733; }
   }
   .card {
     display: grid;
-    grid-template-columns: clamp(76px, 20vw, 118px) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     grid-template-rows: auto auto;
     align-items: center;
-    column-gap: 12px;
+    column-gap: 9px;
     row-gap: 6px;
     padding: 9px;
   }
-  .card-art { grid-column: 1; grid-row: 1 / span 2; width: 100%; align-self: center; }
-  .card h3 { grid-column: 2; grid-row: 1; margin: 0; text-align: left; font-size: 1rem; }
-  .card .matched-name { margin-inline: 0; }
+  .card-art { grid-column: 1; grid-row: 2; width: 100%; align-self: center; }
+  .card h3 { grid-column: 1 / -1; grid-row: 1; margin: 0; text-align: center; font-size: 1rem; }
+  .card .matched-name { margin-inline: auto; }
   .card .attributes { grid-column: 2; grid-row: 2; gap: 5px; }
   .card .attribute-box {
     min-height: 38px;

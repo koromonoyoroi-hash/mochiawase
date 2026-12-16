@@ -372,17 +372,38 @@ a { color: #895733; }
   .counts button { min-height: 38px; border-radius: 9px; }
   .utility-actions { gap: 8px; }
   .result-back, .history-open, .history-close, .share-x, .share-twitter { min-height: 42px; padding: 8px 12px; font-size: .9rem; }
-  .cards { gap: 6px; }
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+    max-width: 560px;
+    overflow: visible;
+  }
+  .card {
+    display: grid;
+    grid-template-columns: clamp(76px, 20vw, 118px) minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    align-items: center;
+    column-gap: 12px;
+    row-gap: 6px;
+    padding: 9px;
+  }
+  .card-art { grid-column: 1; grid-row: 1 / span 2; width: 100%; align-self: center; }
+  .card h3 { grid-column: 2; grid-row: 1; margin: 0; text-align: left; font-size: 1rem; }
+  .card .matched-name { margin-inline: 0; }
+  .card .attributes { grid-column: 2; grid-row: 2; gap: 5px; }
+  .card .attribute-box { min-height: 34px; justify-content: flex-start; padding: 4px 8px; text-align: left; }
 }
 @media (max-width:480px) {
   body { padding: 6px; }
   .shell { min-height: calc(100vh - 12px); padding: 14px 10px 18px; }
+  .hero h1 { text-align: center; font-size: clamp(2rem, 9vw, 2.5rem); }
+  .hero h1 .title-main, .hero h1 .title-tag { display: block; }
   .control-label { align-items: flex-start; }
   .latest-apostle { white-space: normal; text-align: right; font-size: .69rem; }
   .counts { gap: 3px; }
   .counts button { min-height: 35px; padding: 0; border-radius: 8px; }
   .card { padding: 4px; }
-  .cards { gap: 4px; }
+  .cards { gap: 8px; }
   .utility-actions { gap: 6px; }
   .duplicate-setting { font-size: .77rem; gap: 4px; }
 }

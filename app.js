@@ -2,6 +2,7 @@
 const byId = id => document.getElementById(id);
 // Fallback for older saved results without image paths.
 const IMAGE_BY_NAME = {};
+const PUBLIC_APP_URL = "https://koromonoyoroi-hash.github.io/mochiawase/";
 let count = 5;
 let characters = [];
 let shareText = "";
@@ -139,7 +140,7 @@ function render(party) {
   if (allElderine) highlights.push("全員エルダイン × " + party.length);
   const shareLines = ["もち合わせで " + party.length + "人を召喚！  【被り：" + (duplicatesEnabled ? "あり" : "なし") + "】"];
   if (highlights.length) shareLines.push(highlights.join("、"));
-  shareLines.push(names, window.location.href, "#もち合わせ");
+  shareLines.push(names, PUBLIC_APP_URL, "#もち合わせ");
   shareText = shareLines.join("\n");
   const intent = new URL("https://twitter.com/intent/tweet");
   intent.searchParams.set("text", shareText);

@@ -80,7 +80,6 @@ function isElderineParty(party) {
 }
 function render(party) {
   const matched = findMatches(party);
-  byId("result-count").textContent = party.length + "人";
   const summary = byId("matches");
   summary.replaceChildren();
   for (const [label, values, kind] of [

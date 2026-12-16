@@ -41,6 +41,31 @@
     <div id="cards" class="cards"></div>
     <div id="matches" class="matches"></div>
   </section>
+  <section class="sort-mode" aria-label="召喚結果の並べ替え">
+    <h2>ソート</h2>
+    <div class="sort-options" role="radiogroup" aria-label="ソート順">
+      <label><input type="radio" name="sort-mode" value="default" checked><span>デフォルト</span></label>
+      <label><input type="radio" name="sort-mode" value="column"><span>列順</span></label>
+      <label><input type="radio" name="sort-mode" value="personality"><span>性格</span></label>
+      <label><input type="radio" name="sort-mode" value="race"><span>種族</span></label>
+    </div>
+  </section>
+  <section class="cheat-mode" aria-label="チートモード">
+    <h2>チートモード</h2>
+    <div class="cheat-options" role="radiogroup" aria-label="チートモード">
+      <label><input type="radio" name="cheat-mode" value="unused" checked><span>不使用</span></label>
+      <label><input type="radio" name="cheat-mode" value="front"><span>前列のみ</span></label>
+      <label><input type="radio" name="cheat-mode" value="middle"><span>中列のみ</span></label>
+      <label><input type="radio" name="cheat-mode" value="back"><span>後列のみ</span></label>
+      <label><input type="radio" name="cheat-mode" value="max-three"><span>各列3人まで</span></label>
+      <span class="cheat-row-break" aria-hidden="true"></span>
+      <label><input type="radio" name="cheat-mode" value="mad"><span>狂気のみ</span></label>
+      <label><input type="radio" name="cheat-mode" value="calm"><span>冷静のみ</span></label>
+      <label><input type="radio" name="cheat-mode" value="pure"><span>純粋のみ</span></label>
+      <label><input type="radio" name="cheat-mode" value="active"><span>活発のみ</span></label>
+      <label><input type="radio" name="cheat-mode" value="melancholy"><span>憂鬱のみ</span></label>
+    </div>
+  </section>
   <dialog id="history-dialog" aria-labelledby="history-title">
     <div class="history-header">
       <h2 id="history-title">召喚履歴</h2>
@@ -50,7 +75,7 @@
     <p id="history-empty" class="history-empty">まだ召喚履歴はありません。</p>
     <ol id="history-list" class="history-list"></ol>
   </dialog>
-  <footer class="site-footer"><span class="version-tag">ver1.0.7</span><span class="latest-apostle footer-latest">最終追加使徒　リオン</span><span>制作者：<a href="https://x.com/koromonoyoroi" target="_blank" rel="noopener noreferrer">コロモノヨロイ</a></span><span aria-hidden="true">｜</span><a href="https://sites.google.com/view/koromonoyoroi/%E3%83%9B%E3%83%BC%E3%83%A0" target="_blank" rel="noopener noreferrer">他のおもちゃ</a></footer>
+  <footer class="site-footer"><span class="version-tag">ver1.1.0</span><span class="latest-apostle footer-latest">最終追加使徒　リオン</span><span>制作者：<a href="https://x.com/koromonoyoroi" target="_blank" rel="noopener noreferrer">コロモノヨロイ</a></span><span aria-hidden="true">｜</span><a href="https://sites.google.com/view/koromonoyoroi/%E3%83%9B%E3%83%BC%E3%83%A0" target="_blank" rel="noopener noreferrer">他のおもちゃ</a></footer>
 </main>
 </body>
 </html>

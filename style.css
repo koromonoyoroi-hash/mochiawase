@@ -328,6 +328,16 @@ h3 {
 footer { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 30px; text-align: center; color: #8e7155; font-size: .8rem; }
 .footer-latest { white-space: nowrap; text-align: center; font-size: .75rem; }
 .version-tag { color: #a18465; font-size: .72rem; font-weight: 700; white-space: nowrap; }
+.cheat-mode { max-width: 790px; margin: 20px auto 0; padding: 12px 16px; border: 1px dashed #d7c49d; border-radius: 14px; background: #fffaf0a6; }
+.cheat-mode h2 { margin: 0 0 10px; color: #a18465; font-size: .9rem; text-align: center; }
+.sort-mode { max-width: 790px; margin: 20px auto 0; padding: 12px 16px; border: 1px solid #e7d7b5; border-radius: 14px; background: #fffdf6c9; }
+.sort-mode h2 { margin: 0 0 10px; color: #a18465; font-size: .9rem; text-align: center; }
+.sort-options, .cheat-options { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.sort-options label, .cheat-options label { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid #dfcfad; border-radius: 999px; color: #785239; background: #fffdf6; font-size: .82rem; font-weight: 750; cursor: pointer; }
+.sort-options input, .cheat-options input { margin: 0; accent-color: #ed9637; }
+.sort-options label:has(input:checked), .cheat-options label:has(input:checked) { border-color: #e39b48; background: #fff0c5; }
+.sort-options input:focus-visible, .cheat-options input:focus-visible { outline: 2px solid #ca7647; outline-offset: 2px; }
+.cheat-row-break { display: none; }
 a { color: #895733; }
 [hidden] { display: none !important; }
 @keyframes enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
@@ -404,6 +414,9 @@ a { color: #895733; }
     font-size: clamp(1rem, 4vw, 1.15rem);
   }
 }
+@media (min-width:761px) {
+  .cheat-row-break { display: block; flex-basis: 100%; height: 0; }
+}
 @media (max-width:480px) {
   body { padding: 6px; }
   .shell { min-height: calc(100vh - 12px); padding: 14px 10px 18px; }
@@ -438,14 +451,11 @@ a { color: #895733; }
   box-shadow: 0 4px 0 #d9b4cf, 0 8px 18px #b986c242;
 }
 
-
 .control-meta {
   display: flex;
   align-items: center;
   justify-content: flex-end;
   gap: clamp(10px, 2vw, 24px);
 }
-
 .control-label { flex-wrap: wrap; }
 .control-meta { margin-left: auto; }
-

@@ -1,0 +1,770 @@
+{
+  "characters": [
+    {
+      "race": "幽霊",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_72.png",
+      "elderine": false,
+      "name": "バロン"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_65.png",
+      "elderine": true,
+      "name": "イード"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_17.png",
+      "elderine": false,
+      "name": "フリックル"
+    },
+    {
+      "race": "竜族",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_21.png",
+      "elderine": false,
+      "name": "ジェイド"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_57.png",
+      "elderine": false,
+      "name": "エレナ"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_4.png",
+      "elderine": true,
+      "name": "アヤ"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_3.png",
+      "elderine": false,
+      "name": "アメリア"
+    },
+    {
+      "race": "精霊",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_45.png",
+      "elderine": false,
+      "name": "シーラ"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_48.png",
+      "elderine": false,
+      "name": "ベルベット"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_80.png",
+      "elderine": false,
+      "name": "水着コミー"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_82.png",
+      "elderine": false,
+      "name": "グウィン"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_35.png",
+      "elderine": false,
+      "name": "ピコラ"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_24.png",
+      "elderine": false,
+      "name": "レイジー"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_81.png",
+      "elderine": false,
+      "name": "レーテー"
+    },
+    {
+      "race": "精霊",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_31.png",
+      "elderine": false,
+      "name": "メロナ"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_15.png",
+      "elderine": false,
+      "name": "エスピー"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "冷静"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_34.png",
+      "elderine": false,
+      "name": "パトラ"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_56.png",
+      "elderine": false,
+      "name": "ヒルデ"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_37.png",
+      "elderine": false,
+      "name": "リム"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_1.png",
+      "elderine": false,
+      "name": "コミー"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_25.png",
+      "elderine": false,
+      "name": "レヴィ"
+    },
+    {
+      "race": "竜族",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_23.png",
+      "elderine": false,
+      "name": "ギデオン"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_36.png",
+      "elderine": false,
+      "name": "ポーシャー"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_50.png",
+      "elderine": true,
+      "name": "シオン・ザ・DB"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_70.png",
+      "elderine": false,
+      "name": "リスティ"
+    },
+    {
+      "race": "精霊",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_60.png",
+      "elderine": false,
+      "name": "ブランセ"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_61.png",
+      "elderine": false,
+      "name": "エシュール"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_66.png",
+      "elderine": false,
+      "name": "スノキー"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_78.png",
+      "elderine": false,
+      "name": "バリエ"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_11.png",
+      "elderine": false,
+      "name": "チョッピー"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_16.png",
+      "elderine": false,
+      "name": "フェスタ"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_49.png",
+      "elderine": false,
+      "name": "ベル"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_84.png",
+      "elderine": false,
+      "name": "メイドスピッキー"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_74.png",
+      "elderine": false,
+      "name": "ティグ"
+    },
+    {
+      "race": "竜族",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_38.png",
+      "elderine": false,
+      "name": "ルード"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_39.png",
+      "elderine": false,
+      "name": "ルポ"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_54.png",
+      "elderine": false,
+      "name": "バター"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_59.png",
+      "elderine": true,
+      "name": "エピカ"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_64.png",
+      "elderine": false,
+      "name": "シュパン"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_67.png",
+      "elderine": false,
+      "name": "セリーネ"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_8.png",
+      "elderine": false,
+      "name": "カンナ"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_6.png",
+      "elderine": false,
+      "name": "ベニー"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_32.png",
+      "elderine": false,
+      "name": "モモ"
+    },
+    {
+      "race": "精霊",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_47.png",
+      "elderine": true,
+      "name": "ウイ"
+    },
+    {
+      "race": "精霊",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_22.png",
+      "elderine": false,
+      "name": "ジュビー"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_9.png",
+      "elderine": false,
+      "name": "カレン"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_29.png",
+      "elderine": false,
+      "name": "マリー"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "活発"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_33.png",
+      "elderine": false,
+      "name": "ミンス"
+    },
+    {
+      "race": "竜族",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_58.png",
+      "elderine": false,
+      "name": "リッツ"
+    },
+    {
+      "race": "精霊",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_20.png",
+      "elderine": false,
+      "name": "イフリート"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_71.png",
+      "elderine": true,
+      "name": "リニュア"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_69.png",
+      "elderine": false,
+      "name": "ネル"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_75.png",
+      "elderine": false,
+      "name": "ロレット"
+    },
+    {
+      "race": "竜族",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_76.png",
+      "elderine": false,
+      "name": "ピラ"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_13.png",
+      "elderine": false,
+      "name": "ディアナ"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_10.png",
+      "elderine": true,
+      "name": "クロエ"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_83.png",
+      "elderine": false,
+      "name": "ポラン"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_55.png",
+      "elderine": false,
+      "name": "アリス"
+    },
+    {
+      "race": "竜族",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_43.png",
+      "elderine": false,
+      "name": "シスト"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_41.png",
+      "elderine": false,
+      "name": "シェイディ"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_30.png",
+      "elderine": false,
+      "name": "マヨ"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_5.png",
+      "elderine": false,
+      "name": "ベリータ"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_51.png",
+      "elderine": false,
+      "name": "ユミミ"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_26.png",
+      "elderine": false,
+      "name": "マエストロMK2"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "狂気"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_28.png",
+      "elderine": false,
+      "name": "メゾン"
+    },
+    {
+      "race": "精霊",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_63.png",
+      "elderine": false,
+      "name": "ナイア"
+    },
+    {
+      "race": "竜族",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_73.png",
+      "elderine": false,
+      "name": "ダーヤ"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_27.png",
+      "elderine": false,
+      "name": "マーゴ"
+    },
+    {
+      "race": "魔女",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_77.png",
+      "elderine": false,
+      "name": "シェルム"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_68.png",
+      "elderine": false,
+      "name": "キャロット"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_19.png",
+      "elderine": false,
+      "name": "ヘイリー"
+    },
+    {
+      "race": "精霊",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_18.png",
+      "elderine": false,
+      "name": "ガヴィア"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_14.png",
+      "elderine": false,
+      "name": "エルフィン"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_62.png",
+      "elderine": false,
+      "name": "ローネ"
+    },
+    {
+      "race": "竜族",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_52.png",
+      "elderine": true,
+      "name": "ヴィヴィ"
+    },
+    {
+      "race": "竜族",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_42.png",
+      "elderine": false,
+      "name": "シルフィール"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_44.png",
+      "elderine": false,
+      "name": "スピッキー"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_46.png",
+      "elderine": false,
+      "name": "タイダー"
+    },
+    {
+      "race": "精霊",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_7.png",
+      "elderine": false,
+      "name": "ビッグウッド"
+    },
+    {
+      "race": "幽霊",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_40.png",
+      "elderine": false,
+      "name": "サリー"
+    },
+    {
+      "race": "エルフ",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_2.png",
+      "elderine": false,
+      "name": "アレット"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "純粋"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_12.png",
+      "elderine": false,
+      "name": "キュウイ"
+    },
+    {
+      "race": "妖精",
+      "personalities": [
+        "純粋",
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_79.png",
+      "elderine": true,
+      "name": "ジョアン"
+    },
+    {
+      "race": "ミスティック",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_53.png",
+      "elderine": true,
+      "name": "ヨミ"
+    },
+    {
+      "race": "獣人",
+      "personalities": [
+        "憂鬱"
+      ],
+      "image": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_85.png",
+      "elderine": true,
+      "name": "リオン"
+    }
+  ]
+}

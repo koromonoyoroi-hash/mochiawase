@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>もち合わせ【同人作品】</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main class="shell">
+  <header class="hero">
+    <h1>もち合わせ【同人作品】</h1>
+    <p class="lead">遊び方は無限大</p>
+  </header>
+  <section class="controls" aria-label="召喚設定">
+    <div class="control-label">
+      <span class="count-label">召喚人数 <span>1〜9人</span></span>
+      <div class="control-meta">
+        <label class="duplicate-setting">
+          <span class="duplicate-title">使徒の被り</span>
+          <span class="switch-state">OFF</span>
+          <input id="duplicates-toggle" type="checkbox" role="switch" aria-label="使徒の被り">
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+          <span class="switch-state">ON</span>
+        </label>
+        <span class="latest-apostle">最終追加使徒　リオン</span>
+      </div>
+    </div>
+    <div id="counts" class="counts" role="group" aria-label="召喚人数"></div>
+    <button id="summon" class="summon" disabled>✦ 使徒を召喚する</button>
+    <div class="utility-actions">
+
+      <button id="result-back" class="result-back" type="button" disabled>↶ 1回戻す</button>
+      <button id="history-open" class="history-open" type="button">召喚履歴</button>
+      <a id="share-twitter" class="share-x share-twitter" target="_blank" rel="noopener noreferrer" aria-label="Twitter（現X）でつぶやく" href="#" aria-disabled="true" tabindex="-1">Twitter（現X）でつぶやく</a>
+
+    </div>
+    <p id="status" class="status" role="status" hidden><span id="status-message"></span></p>
+  </section>
+  <section id="results" class="results" aria-live="polite" aria-label="召喚結果" hidden>
+    <div class="result-heading"><h2>召喚結果</h2><span id="result-count"></span></div>
+    <div id="matches" class="matches"></div>
+    <div id="cards" class="cards"></div>
+  </section>
+  <dialog id="history-dialog" aria-labelledby="history-title">
+    <div class="history-header">
+      <h2 id="history-title">召喚履歴</h2>
+      <button id="history-close" class="history-close" type="button" aria-label="履歴を閉じる">閉じる</button>
+    </div>
+    <p class="history-help">最新100回まで保存されます。選ぶと召喚結果を表示します。</p>
+    <p id="history-empty" class="history-empty">まだ召喚履歴はありません。</p>
+    <ol id="history-list" class="history-list"></ol>
+  </dialog>
+  <footer class="site-footer">制作者：<a href="https://x.com/koromonoyoroi" target="_blank" rel="noopener noreferrer">コロモノヨロイ</a><span aria-hidden="true">　｜　</span><a href="https://sites.google.com/view/koromonoyoroi/%E3%83%9B%E3%83%BC%E3%83%A0" target="_blank" rel="noopener noreferrer">他のおもちゃ</a></footer>
+</main>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

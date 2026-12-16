@@ -325,7 +325,8 @@ h3 {
 }
 .apostle-name { border: 1px solid #e5b83b; }
 .share-actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
-footer { margin-top: 30px; text-align: center; color: #8e7155; font-size: .8rem; }
+footer { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 30px; text-align: center; color: #8e7155; font-size: .8rem; }
+.footer-latest { white-space: nowrap; text-align: center; font-size: .75rem; }
 a { color: #895733; }
 [hidden] { display: none !important; }
 @keyframes enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }

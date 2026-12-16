@@ -113,7 +113,7 @@ function render(party) {
       const image = element("img", "");
       image.alt = "";
       image.addEventListener("error", fallback, {once: true});
-      image.src = /^https?:\/\//i.test(imagePath) ? imagePath : "/" + imagePath.replace(/^\/+/, "");
+      image.src = /^https?:\/\//i.test(imagePath) ? imagePath : new URL(imagePath, document.baseURI).href;
       art.append(image);
     } else {
       fallback();

@@ -1,1028 +1,1040 @@
 {
-  "characters": [
-    {
-      "name": "バロン",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_72.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "イード",
-      "elderine": true,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_65.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "フリックル",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_17.png",
-      "race": "魔女"
-    },
-    {
-      "name": "ジェイド",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_21.png",
-      "race": "竜族"
-    },
-    {
-      "name": "エレナ",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_57.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "アヤ",
-      "elderine": true,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_4.png",
-      "race": "魔女"
-    },
-    {
-      "name": "アメリア",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_3.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "シーラ",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_45.png",
-      "race": "精霊"
-    },
-    {
-      "name": "ベルベット",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_48.png",
-      "race": "魔女"
-    },
-    {
-      "name": "水着コミー",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_80.png",
-      "race": "獣人"
-    },
-    {
-      "name": "グウィン",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_82.png",
-      "race": "獣人"
-    },
-    {
-      "name": "ピコラ",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_35.png",
-      "race": "魔女"
-    },
-    {
-      "name": "レイジー",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_24.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "レーテー",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_81.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "メロナ",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_31.png",
-      "race": "精霊"
-    },
-    {
-      "name": "エスピー",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_15.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "パトラ",
-      "elderine": false,
-      "personalities": [
-        "冷静"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_34.png",
-      "race": "妖精"
-    },
-    {
-      "name": "ヒルデ",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_56.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "リム",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_37.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "コミー",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_1.png",
-      "race": "獣人"
-    },
-    {
-      "name": "レヴィ",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_25.png",
-      "race": "魔女"
-    },
-    {
-      "name": "ギデオン",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_23.png",
-      "race": "竜族"
-    },
-    {
-      "name": "ポーシャー",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_36.png",
-      "race": "魔女"
-    },
-    {
-      "name": "シオン・ザ・DB",
-      "elderine": true,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_50.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "リスティ",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_70.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "ブランセ",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_60.png",
-      "race": "精霊"
-    },
-    {
-      "name": "エシュール",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_61.png",
-      "race": "妖精"
-    },
-    {
-      "name": "スノキー",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_66.png",
-      "race": "魔女"
-    },
-    {
-      "name": "バリエ",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_78.png",
-      "race": "魔女"
-    },
-    {
-      "name": "チョッピー",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_11.png",
-      "race": "獣人"
-    },
-    {
-      "name": "フェスタ",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_16.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "ベル",
-      "elderine": false,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_49.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "メイドスピッキー",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_84.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "ティグ",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_74.png",
-      "race": "獣人"
-    },
-    {
-      "name": "ルード",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_38.png",
-      "race": "竜族"
-    },
-    {
-      "name": "ルポ",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_39.png",
-      "race": "獣人"
-    },
-    {
-      "name": "バター",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_54.png",
-      "race": "獣人"
-    },
-    {
-      "name": "エピカ",
-      "elderine": true,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_59.png",
-      "race": "獣人"
-    },
-    {
-      "name": "シュパン",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_64.png",
-      "race": "妖精"
-    },
-    {
-      "name": "セリーネ",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_67.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "カンナ",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_8.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "ベニー",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_6.png",
-      "race": "獣人"
-    },
-    {
-      "name": "モモ",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_32.png",
-      "race": "獣人"
-    },
-    {
-      "name": "ウイ",
-      "elderine": true,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_47.png",
-      "race": "精霊"
-    },
-    {
-      "name": "ジュビー",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_22.png",
-      "race": "精霊"
-    },
-    {
-      "name": "カレン",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_9.png",
-      "race": "妖精"
-    },
-    {
-      "name": "マリー",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_29.png",
-      "race": "妖精"
-    },
-    {
-      "name": "ミンス",
-      "elderine": false,
-      "personalities": [
-        "活発"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_33.png",
-      "race": "獣人"
-    },
-    {
-      "name": "リッツ",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_58.png",
-      "race": "竜族"
-    },
-    {
-      "name": "イフリート",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_20.png",
-      "race": "精霊"
-    },
-    {
-      "name": "リニュア",
-      "elderine": true,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_71.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "ネル",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_69.png",
-      "race": "妖精"
-    },
-    {
-      "name": "ロレット",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_75.png",
-      "race": "魔女"
-    },
-    {
-      "name": "ピラ",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_76.png",
-      "race": "竜族"
-    },
-    {
-      "name": "ディアナ",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_13.png",
-      "race": "獣人"
-    },
-    {
-      "name": "クロエ",
-      "elderine": true,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_10.png",
-      "race": "妖精"
-    },
-    {
-      "name": "ポラン",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_83.png",
-      "race": "妖精"
-    },
-    {
-      "name": "アリス",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_55.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "シスト",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_43.png",
-      "race": "竜族"
-    },
-    {
-      "name": "シェイディ",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_41.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "マヨ",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_30.png",
-      "race": "妖精"
-    },
-    {
-      "name": "ベリータ",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_5.png",
-      "race": "魔女"
-    },
-    {
-      "name": "ユミミ",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_51.png",
-      "race": "獣人"
-    },
-    {
-      "name": "マエストロMK2",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_26.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "メゾン",
-      "elderine": false,
-      "personalities": [
-        "狂気"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_28.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "ナイア",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_63.png",
-      "race": "精霊"
-    },
-    {
-      "name": "ダーヤ",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_73.png",
-      "race": "竜族"
-    },
-    {
-      "name": "マーゴ",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_27.png",
-      "race": "獣人"
-    },
-    {
-      "name": "シェルム",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_77.png",
-      "race": "魔女"
-    },
-    {
-      "name": "キャロット",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_68.png",
-      "race": "妖精"
-    },
-    {
-      "name": "ヘイリー",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_19.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "ガヴィア",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_18.png",
-      "race": "精霊"
-    },
-    {
-      "name": "エルフィン",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_14.png",
-      "race": "妖精"
-    },
-    {
-      "name": "ローネ",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_62.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "ヴィヴィ",
-      "elderine": true,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_52.png",
-      "race": "竜族"
-    },
-    {
-      "name": "シルフィール",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_42.png",
-      "race": "竜族"
-    },
-    {
-      "name": "スピッキー",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_44.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "タイダー",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "後列"
-      ],
-      "image": "images/apostles/i_c_46.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "ビッグウッド",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_7.png",
-      "race": "精霊"
-    },
-    {
-      "name": "サリー",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_40.png",
-      "race": "幽霊"
-    },
-    {
-      "name": "アレット",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_2.png",
-      "race": "エルフ"
-    },
-    {
-      "name": "キュウイ",
-      "elderine": false,
-      "personalities": [
-        "純粋"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_12.png",
-      "race": "妖精"
-    },
-    {
-      "name": "ジョアン",
-      "elderine": true,
-      "personalities": [
-        "純粋",
-        "憂鬱"
-      ],
-      "positions": [
-        "前列",
-        "中列",
-        "後列",
-        "全列"
-      ],
-      "image": "images/apostles/i_c_79.png",
-      "race": "妖精"
-    },
-    {
-      "name": "ヨミ",
-      "elderine": true,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "中列"
-      ],
-      "image": "images/apostles/i_c_53.png",
-      "race": "ミスティック"
-    },
-    {
-      "name": "リオン",
-      "elderine": true,
-      "personalities": [
-        "憂鬱"
-      ],
-      "positions": [
-        "前列"
-      ],
-      "image": "images/apostles/i_c_85.png",
-      "race": "獣人"
-    }
-  ]
+    "characters":  [
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_72.png",
+                           "name":  "バロン",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_65.png",
+                           "name":  "イード",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_17.png",
+                           "name":  "フリックル",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "竜族",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_21.png",
+                           "name":  "ジェイド",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_57.png",
+                           "name":  "エレナ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_4.png",
+                           "name":  "アヤ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_3.png",
+                           "name":  "アメリア",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "精霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_45.png",
+                           "name":  "シーラ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_48.png",
+                           "name":  "ベルベット",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_80.png",
+                           "name":  "水着コミー",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_82.png",
+                           "name":  "グウィン",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_35.png",
+                           "name":  "ピコラ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_24.png",
+                           "name":  "レイジー",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_81.png",
+                           "name":  "レーテー",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "精霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_31.png",
+                           "name":  "メロナ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_15.png",
+                           "name":  "エスピー",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "冷静"
+                                             ],
+                           "image":  "images/apostles/i_c_34.png",
+                           "name":  "パトラ",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_56.png",
+                           "name":  "ヒルデ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_37.png",
+                           "name":  "リム",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_1.png",
+                           "name":  "コミー",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_25.png",
+                           "name":  "レヴィ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "竜族",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_23.png",
+                           "name":  "ギデオン",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_36.png",
+                           "name":  "ポーシャー",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_50.png",
+                           "name":  "シオン・ザ・DB",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_70.png",
+                           "name":  "リスティ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "精霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_60.png",
+                           "name":  "ブランセ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_61.png",
+                           "name":  "エシュール",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_66.png",
+                           "name":  "スノキー",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_78.png",
+                           "name":  "バリエ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_11.png",
+                           "name":  "チョッピー",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_16.png",
+                           "name":  "フェスタ",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_49.png",
+                           "name":  "ベル",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_84.png",
+                           "name":  "メイドスピッキー",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_74.png",
+                           "name":  "ティグ",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "竜族",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_38.png",
+                           "name":  "ルード",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_39.png",
+                           "name":  "ルポ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_54.png",
+                           "name":  "バター",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_59.png",
+                           "name":  "エピカ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_64.png",
+                           "name":  "シュパン",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_67.png",
+                           "name":  "セリーネ",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_8.png",
+                           "name":  "カンナ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_6.png",
+                           "name":  "ベニー",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_32.png",
+                           "name":  "モモ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "精霊",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_47.png",
+                           "name":  "ウイ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "精霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_22.png",
+                           "name":  "ジュビー",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_9.png",
+                           "name":  "カレン",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_29.png",
+                           "name":  "マリー",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_33.png",
+                           "name":  "ミンス",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "竜族",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_58.png",
+                           "name":  "リッツ",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "精霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_20.png",
+                           "name":  "イフリート",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_71.png",
+                           "name":  "リニュア",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_69.png",
+                           "name":  "ネル",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_75.png",
+                           "name":  "ロレット",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "竜族",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_76.png",
+                           "name":  "ピラ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_13.png",
+                           "name":  "ディアナ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_10.png",
+                           "name":  "クロエ",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_83.png",
+                           "name":  "ポラン",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_55.png",
+                           "name":  "アリス",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "竜族",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_43.png",
+                           "name":  "シスト",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_41.png",
+                           "name":  "シェイディ",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_30.png",
+                           "name":  "マヨ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_5.png",
+                           "name":  "ベリータ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_51.png",
+                           "name":  "ユミミ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_26.png",
+                           "name":  "マエストロMK2",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "狂気"
+                                             ],
+                           "image":  "images/apostles/i_c_28.png",
+                           "name":  "メゾン",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "精霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_63.png",
+                           "name":  "ナイア",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "竜族",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_73.png",
+                           "name":  "ダーヤ",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_27.png",
+                           "name":  "マーゴ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "魔女",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_77.png",
+                           "name":  "シェルム",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_68.png",
+                           "name":  "キャロット",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_19.png",
+                           "name":  "ヘイリー",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "精霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_18.png",
+                           "name":  "ガヴィア",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_14.png",
+                           "name":  "エルフィン",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_62.png",
+                           "name":  "ローネ",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "竜族",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_52.png",
+                           "name":  "ヴィヴィ",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "竜族",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_42.png",
+                           "name":  "シルフィール",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_44.png",
+                           "name":  "スピッキー",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "活発"
+                                             ],
+                           "image":  "images/apostles/i_c_46.png",
+                           "name":  "タイダー",
+                           "positions":  [
+                                             "後列"
+                                         ]
+                       },
+                       {
+                           "race":  "精霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_7.png",
+                           "name":  "ビッグウッド",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "幽霊",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_40.png",
+                           "name":  "サリー",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "エルフ",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_2.png",
+                           "name":  "アレット",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_12.png",
+                           "name":  "キュウイ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "妖精",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "純粋",
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_79.png",
+                           "name":  "ジョアン",
+                           "positions":  [
+                                             "前列",
+                                             "中列",
+                                             "後列",
+                                             "全列"
+                                         ]
+                       },
+                       {
+                           "race":  "ミスティック",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_53.png",
+                           "name":  "ヨミ",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       },
+                       {
+                           "race":  "獣人",
+                           "elderine":  true,
+                           "personalities":  [
+                                                 "憂鬱"
+                                             ],
+                           "image":  "images/apostles/i_c_85.png",
+                           "name":  "リオン",
+                           "positions":  [
+                                             "前列"
+                                         ]
+                       },
+                       {
+                           "race":  "竜族",
+                           "elderine":  false,
+                           "personalities":  [
+                                                 "純粋"
+                                             ],
+                           "image":  "images/apostles/i_c_86.png",
+                           "name":  "オパール",
+                           "positions":  [
+                                             "中列"
+                                         ]
+                       }
+                   ]
 }
